@@ -10,8 +10,8 @@ Use existing variable names from .proto files to avoid confusion.
  
 > Class Name
 
-> Corrisponding .proto file :
+> Corresponding .proto file :
 > https://........proto
 
-> Corrisponding API guide:
+> Corresponding API guide:
 > https://apiguide.ostinato.org/module_CLASSNAMEHERE.html> 
