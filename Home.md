@@ -1,0 +1,16 @@
+# Link to Ostinato Python API guide
+https://apiguide.ostinato.org/module_arp.html
+
+# Documentation Guide
+## Variable Naming
+
+## Sample Documentation for Protocols
+> Author: Author Name, Email
+ 
+> Class Name
+
+> Corrisponding .proto file :
+> https://........proto
+
+> Corrisponding API guide:
+> https://apiguide.ostinato.org/module_CLASSNAMEHERE.html> 
